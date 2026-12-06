@@ -1,0 +1,33 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+.vercel/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Markdown & PNG Files
+*.md
+*.MD
+*.markdown
+*.png
+*.PNG
+
+# Temporary, Cache & OS Files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+*.local
+*.tsbuildinfo
+.cache/
+tmp/
+temp/
+.DS_Store
+Thumbs.db

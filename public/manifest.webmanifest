@@ -1,0 +1,18 @@
+{
+  "name": "PocketFlow Expense Tracker",
+  "short_name": "PocketFlow",
+  "description": "Track every dollar, reach every goal with AI-powered spending predictions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F7F8",
+  "theme_color": "#8B5CF6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
